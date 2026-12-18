@@ -1,0 +1,17 @@
+{
+  "name": "hatbox-email",
+  "owner": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "plugins": [
+    {
+      "name": "hatbox-email",
+      "source": "./",
+      "description": "Get the real email of the person who can say yes, checked so it won't bounce, plus a short personal email that gets replies. Say \"set up hatbox email writer\" after installing."
+    }
+  ],
+  "metadata": {
+    "description": "Hatbox Email Writer by tryhatbox.com: Get the real email of the person who can say yes, checked so it won't bounce, plus a short personal email that gets replies. Say \"set up hatbox email writer\" after installing."
+  }
+}

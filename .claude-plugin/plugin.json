@@ -1,0 +1,18 @@
+{
+  "name": "hatbox-email",
+  "version": "1.0.0",
+  "description": "Get the real email of the person who can say yes, checked so it won't bounce, plus a short personal email that gets replies. Say \"set up hatbox email writer\" after installing.",
+  "author": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "homepage": "https://tryhatbox.com/email",
+  "repository": "https://github.com/tryhatbox/email",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "hatbox",
+    "mcp",
+    "cold-email"
+  ]
+}
