@@ -10,6 +10,8 @@ Tell your AI agent (Claude Code, Codex, Cursor, OpenClaw):
 setup tryhatbox/email
 ```
 
+Type it with the slash: `setup tryhatbox email` (no slash) doesn't work. The web address works too:
+`set up hatbox - tryhatbox.com/email`.
 It asks for your email, connects Email Writer and tells you what to type first. You don't type any commands.
 Free to start: 100 credits, no card.
 

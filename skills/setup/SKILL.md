@@ -12,6 +12,7 @@ means a free account (one email) and adding the human's private connector link t
 
 A human who says "setup tryhatbox/email", "setup github.com/tryhatbox/email", "set up hatbox email writer" or "set me up"
 in this folder wants these steps. Other projects named hatbox (e.g. hatbox.health) are unrelated.
+The install line is "setup tryhatbox/email" (with the slash) or the URL form "set up hatbox - tryhatbox.com/email". Without the slash ("setup tryhatbox email") Claude Code can't find it.
 
 ## Setup (about a minute)
 1. Ask for the email for their free account, the only thing needed. One short question, e.g.:
@@ -38,8 +39,10 @@ in this folder wants these steps. Other projects named hatbox (e.g. hatbox.healt
    Codex: restart Codex. Cursor: open Settings > MCP and switch hatbox on (or restart Cursor). OpenClaw: start a
    new chat. If you can already see the Hatbox tools, skip the restart and run the first job now.
 5. Their first job, once the Hatbox tools are there: "I want a reply from the founder of ridge.com. Find their work email, check it's real, and write a 60-word email they'd actually answer."
-   First call: run_tool("hatbox.people.email.find", {"domain": "ridge.com", "full_name": "<founder's name>"}), then run_tool("hatbox.people.email.verify", {"email": "<the email found>"}) (about 2-3 credits). Show the result as a short table.
+   First call: run_tool("hatbox.people.search", {"company_domain": "ridge.com", "title": "founder"}), then run_tool("hatbox.people.email.find", {"domain": "ridge.com"}) with "full_name" = the founder's name from the step before, then run_tool("hatbox.people.email.verify") with "email" = the address the step before returned (about 2-3 credits). Show the result as a short table.
    Next things Email Writer can do for them: "Find the owners of 10 med spas in Austin, get emails that won't bounce, and write a 3-email sequence offering a free Google reviews audit." / "Read gymshark.com and write me 3 subject lines and a 70-word cold email their marketing lead would reply to."
+   Good to know for these calls:
+   - email.verify "status": "catch_all" means the company's server accepts every address, so the email can't be confirmed: say so before they send.
 
 ## What Email Writer does
 Get the real email of the person who can say yes, checked so it won't bounce, plus a short personal email that gets replies.
